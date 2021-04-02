@@ -10,3 +10,4 @@ kdfkdkfjdkjkdjfjdkjdfj>
 --- | --- | --- |
 | Stats | Polling | Date |
 
+![Race Stats](https://github.com/jnewell22/DialecticalDelight/blob/master/166876843_10159006177495309_460746467037140491_n.jpg)
