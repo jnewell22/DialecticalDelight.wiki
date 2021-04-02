@@ -13,3 +13,5 @@ kdfkdkfjdkjkdjfjdkjdfj>
 ![Race Stats](https://github.com/jnewell22/DialecticalDelight/blob/master/166876843_10159006177495309_460746467037140491_n.jpg)
 
 [jnewell9930@gmail.com](mailto:jnewell9930@gmao.com)
+
+[jnewell9930@gmail.com](mailto:jnewell9930@gmail.com)
