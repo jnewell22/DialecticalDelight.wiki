@@ -3,8 +3,6 @@
 
 # Table of Contents
 1. [Section 1](https://github.com/jnewell22/DialecticalDelight/wiki/Test-1/_edit#playwire-plugin)
-2. [Section 2](https://github.com/jnewell22/DialecticalDelight/wiki/Test-1/_edit#playwire-steps)
-3. [Section 3](Personal-Life)
 
 > kjfkdjfdkjdkddkkjdjf
 kdfkdkfjdkjkdjfjdkjdfj> 
